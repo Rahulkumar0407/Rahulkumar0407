@@ -59,12 +59,11 @@ AI-powered structured learning platform for DSA, System Design, and DBMS — **1
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript, TypeScript, Java, Python, Go, C |
-| **Frontend** | React.js, Next.js, Tailwind CSS, HTML5, CSS3 |
-| **Backend** | Node.js, Express.js, REST APIs, Socket.IO |
-| **Database & Cloud** | PostgreSQL, MongoDB, Supabase, Cloudflare Workers, Vercel, Render |
-| **Testing & Developer Tools** | Playwright, Vitest, React Testing Library, Git, GitHub |
-| **AI & Integrations** | Gemini API, OpenRouter, Groq, Razorpay, SendGrid, TP Streams, LinkedIn REST API |
+| **Languages** | TypeScript, JavaScript, C++, Python, Go |
+| **Frontend** | Next.js, React, Tailwind CSS |
+| **Backend** | Node.js, Express.js |
+| **Databases & Cloud** | PostgreSQL, Supabase, MongoDB |
+| **Testing & Developer Tools** | Playwright, Git |
 
 ---
 
