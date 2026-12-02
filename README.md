@@ -59,7 +59,7 @@ AI-powered structured learning platform for DSA, System Design, and DBMS — **1
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | TypeScript, JavaScript, C++, Python, Go |
+| **Languages** | TypeScript, JavaScript, C++, Python |
 | **Frontend** | Next.js, React, Tailwind CSS |
 | **Backend** | Node.js, Express.js |
 | **Databases & Cloud** | PostgreSQL, Supabase, MongoDB |
