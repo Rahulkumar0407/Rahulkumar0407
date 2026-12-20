@@ -1,75 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="172" viewBox="0 0 400 172" role="img" aria-labelledby="sqTitle sqDesc">
-  <title id="sqTitle">SocIQ — content intelligence</title>
-  <desc id="sqDesc">Project card for SocIQ, a content intelligence project. A three-step pipeline from Research (sources) to Verify (claims) to Publish (approval), with dots travelling between steps. From research to post. Evidence and creator approval.</desc>
-  <defs>
-    <linearGradient id="sq-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#0F172A"/>
-    </linearGradient>
-    <radialGradient id="sq-glow">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity=".14"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="sq-box" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#16223A"/>
-      <stop offset="1" stop-color="#111C2E"/>
-    </linearGradient>
-    <clipPath id="sq-clip">
-      <rect x="0.5" y="0.5" width="399" height="171" rx="12"/>
-    </clipPath>
-    <style>
-      .sq-kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; fill: #38BDF8; }
-      .sq-h { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
-      .sq-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 10px; font-weight: 500; fill: #38BDF8; }
-      .sq-headline { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #F8FAFC; }
-      .sq-tagline { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #94A3B8; }
-      .sq-hi { fill: none; stroke: #38BDF8; stroke-width: 1.2; opacity: .22; }
-      .sq-hi1 { animation: sq-border 9s ease-in-out infinite; }
-      .sq-hi2 { animation: sq-border 9s ease-in-out infinite; animation-delay: -3s; }
-      .sq-hi3 { animation: sq-border 9s ease-in-out infinite; animation-delay: -6s; }
-      .sq-dot1 { animation: sq-travel 5.2s ease-in-out infinite; }
-      .sq-dot2 { animation: sq-travel 5.2s ease-in-out infinite; animation-delay: -2.6s; }
-      @keyframes sq-border { 0%, 100% { opacity: .14; } 12%, 26% { opacity: .85; } 42% { opacity: .14; } }
-      @keyframes sq-travel {
-        0% { transform: translateX(-7px); opacity: 0; }
-        10% { opacity: 1; }
-        46% { transform: translateX(7px); opacity: 1; }
-        58% { transform: translateX(7px); opacity: 0; }
-        100% { transform: translateX(-7px); opacity: 0; }
-      }
-      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-    </style>
-  </defs>
-  <g clip-path="url(#sq-clip)">
-    <rect width="400" height="172" fill="url(#sq-bg)"/>
-    <ellipse cx="200" cy="77" rx="182" ry="54" fill="url(#sq-glow)"/>
-
-    <text class="sq-kicker" x="18" y="23">02 / CONTENT INTELLIGENCE</text>
-    <path d="M18 31H382" fill="none" stroke="#334155" stroke-width="1.2"/>
-
-    <rect x="18" y="53" width="112" height="48" rx="5" fill="url(#sq-box)" stroke="#334155"/>
-    <text class="sq-h" x="74" y="73" text-anchor="middle">Research</text>
-    <text class="sq-sub" x="74" y="88" text-anchor="middle">sources</text>
-    <rect class="sq-hi sq-hi1" x="18" y="53" width="112" height="48" rx="5"/>
-
-    <rect x="144" y="53" width="112" height="48" rx="5" fill="url(#sq-box)" stroke="#334155"/>
-    <text class="sq-h" x="200" y="73" text-anchor="middle">Verify</text>
-    <text class="sq-sub" x="200" y="88" text-anchor="middle">claims</text>
-    <rect class="sq-hi sq-hi2" x="144" y="53" width="112" height="48" rx="5"/>
-
-    <rect x="270" y="53" width="112" height="48" rx="5" fill="url(#sq-box)" stroke="#334155"/>
-    <text class="sq-h" x="326" y="73" text-anchor="middle">Publish</text>
-    <text class="sq-sub" x="326" y="88" text-anchor="middle">approval</text>
-    <rect class="sq-hi sq-hi3" x="270" y="53" width="112" height="48" rx="5"/>
-
-    <path d="M130 77H144" fill="none" stroke="#38BDF8" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="3 2"/>
-    <path d="M256 77H270" fill="none" stroke="#38BDF8" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="3 2"/>
-    <circle class="sq-dot1" cx="137" cy="77" r="2.2" fill="#38BDF8"/>
-    <circle class="sq-dot2" cx="263" cy="77" r="2.2" fill="#38BDF8"/>
-
-    <text class="sq-headline" x="18" y="139">From research to post.</text>
-    <text class="sq-tagline" x="18" y="155">Evidence and creator approval</text>
-  </g>
-  <rect x="0.5" y="0.5" width="399" height="171" rx="12" fill="none" stroke="#1E293B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="sq-title sq-desc">
+<title id="sq-title">SocIQ — sources to approval flow</title>
+<desc id="sq-desc">Flow diagram in four stages. Hacker News, GitHub, arXiv and RSS lead to claims checked, then draft in your voice, then you approve before posting.</desc>
+<style>.sq-in0{animation:sq-in .7s ease-out 0s backwards}.sq-in1{animation:sq-in .7s ease-out .3s backwards}.sq-in2{animation:sq-in .7s ease-out .6s backwards}.sq-in3{animation:sq-in .7s ease-out .9s backwards}.sq-march{animation:sq-march 1.6s linear infinite}.sq-amber{animation:sq-pulse 1.6s ease-in-out infinite alternate}@keyframes sq-in{from{opacity:0;transform:translateY(6px)}}@keyframes sq-march{to{stroke-dashoffset:-18}}@keyframes sq-pulse{from{opacity:1}to{opacity:.72}}@media (prefers-reduced-motion: reduce){*{animation:none !important}}</style>
+<rect x="0.5" y="0.5" width="999" height="189" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1" rx="12"/>
+<path class="sq-march" d="M238 95H270" fill="none" stroke="#D4D4D4" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M270 89L278 95L270 101" fill="none" stroke="#D4D4D4" stroke-width="1.5"/> <path class="sq-march" d="M428 95H460" fill="none" stroke="#D4D4D4" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M460 89L468 95L460 101" fill="none" stroke="#D4D4D4" stroke-width="1.5"/> <path class="sq-march" d="M618 95H650" fill="none" stroke="#D4D4D4" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M650 89L658 95L650 101" fill="none" stroke="#D4D4D4" stroke-width="1.5"/> <g class="sq-in0"><rect x="8" y="63" width="230" height="64" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/><text x="123" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#111111">Hacker News</text><text x="123" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#595959">GitHub · arXiv · RSS</text></g> <g class="sq-in1"><rect x="278" y="63" width="150" height="64" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/><text x="353" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#111111">claims</text><text x="353" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#111111">checked</text></g> <g class="sq-in2"><rect x="468" y="63" width="150" height="64" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/><text x="543" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#111111">draft in your</text><text x="543" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#111111">voice</text></g> <g class="sq-in3"><rect class="sq-amber" x="658" y="63" width="230" height="64" fill="#D97706" stroke="#111111" stroke-width="1.5"/><text x="773" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#111111">you approve</text><text x="773" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#111111">before posting</text></g>
 </svg>

@@ -1,157 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Rahul Kumar — Software Engineer</title>
-  <desc id="heroDesc">Light editorial banner. Kicker: New Delhi, India · Software Engineer. Title: Rahul Kumar. Subtitle: Full-stack engineer · developer tooling · AI systems. Meta: rahull.tech · github.com/Rahulkumar0407. On the right, an abstract signal motif with a pulsing orbital core and two fingerprint chips: a92f·a92f labelled match, and a92f·e31b labelled drift.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#F4F5F7"/>
-    </linearGradient>
-    <radialGradient id="glowA">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity=".09"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB">
-      <stop offset="0" stop-color="#0284C7" stop-opacity=".05"/>
-      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0284C7"/>
-      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="fadeLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E2E8F0"/>
-      <stop offset=".72" stop-color="#E2E8F0" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#E2E8F0" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0284C7" stop-opacity=".7"/>
-      <stop offset=".6" stop-color="#38BDF8" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#0284C7" stop-opacity=".06"/>
-    </linearGradient>
-    <linearGradient id="chipFill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#F4F5F7"/>
-    </linearGradient>
-    <linearGradient id="sheenBandGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset=".4" stop-color="#38BDF8" stop-opacity=".7"/>
-      <stop offset=".6" stop-color="#0284C7" stop-opacity=".9"/>
-      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
-    </linearGradient>
-    <mask id="glyphMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="300">
-      <rect width="1000" height="300" fill="#000000"/>
-      <text class="title" x="44" y="140" fill="#FFFFFF">Rahul Kumar</text>
-    </mask>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#64748B" fill-opacity=".11"/>
-    </pattern>
-    <linearGradient id="dotFade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset=".34" stop-color="#000000"/>
-      <stop offset=".72" stop-color="#FFFFFF"/>
-    </linearGradient>
-    <mask id="dotMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="300">
-      <rect width="1000" height="300" fill="url(#dotFade)"/>
-    </mask>
-    <clipPath id="clip">
-      <rect x="0.5" y="0.5" width="999" height="299" rx="16"/>
-    </clipPath>
-    <style>
-      .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 12px; font-weight: 600; letter-spacing: 2.2px; fill: #0284C7; }
-      .title { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 70px; font-weight: 800; letter-spacing: -2px; }
-      .subtitle { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 500; letter-spacing: .1px; fill: #334155; }
-      .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 11.5px; font-weight: 500; letter-spacing: 1px; fill: #94A3B8; }
-      .chipHash { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 11.5px; font-weight: 600; letter-spacing: .2px; }
-      .chipLabel { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.1px; }
-      .driftA { animation: driftA 26s ease-in-out infinite alternate; }
-      .driftB { animation: driftB 32s ease-in-out infinite alternate; }
-      .spin { transform-box: view-box; transform-origin: 866px 150px; animation: spin 56s linear infinite; }
-      .spinRev { transform-box: view-box; transform-origin: 866px 150px; animation: spinRev 38s linear infinite; }
-      .core { transform-box: view-box; transform-origin: 866px 150px; animation: corePulse 5.5s ease-in-out infinite; }
-      .dotPulse { animation: dotPulse 4.2s ease-in-out infinite; }
-      .sheenBand { animation: sheen 12s cubic-bezier(.45,.05,.55,.95) infinite; }
-      .linkA, .linkB { animation: march 3.2s linear infinite; }
-      .linkB { animation-direction: reverse; }
-      @keyframes driftA { from { transform: translate(0, 0); } to { transform: translate(-16px, 10px); } }
-      @keyframes driftB { from { transform: translate(0, 0); } to { transform: translate(14px, -12px); } }
-      @keyframes spin { to { transform: rotate(360deg); } }
-      @keyframes spinRev { to { transform: rotate(-360deg); } }
-      @keyframes corePulse { 0%, 100% { transform: scale(.82); opacity: .7; } 50% { transform: scale(1.12); opacity: 1; } }
-      @keyframes dotPulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
-      @keyframes sheen { 0% { transform: translateX(0); } 34%, 100% { transform: translateX(800px); } }
-      @keyframes march { to { stroke-dashoffset: -14; } }
-      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-    </style>
-  </defs>
-
-  <g clip-path="url(#clip)">
-    <rect width="1000" height="300" fill="url(#bg)"/>
-    <rect width="1000" height="300" fill="url(#dots)" mask="url(#dotMask)"/>
-
-    <!-- soft aurora glows behind the motif -->
-    <g class="driftA" aria-hidden="true">
-      <ellipse cx="900" cy="44" rx="190" ry="140" fill="url(#glowA)"/>
-    </g>
-    <g class="driftB" aria-hidden="true">
-      <ellipse cx="724" cy="296" rx="210" ry="130" fill="url(#glowB)"/>
-    </g>
-
-    <!-- editorial framing rules -->
-    <rect x="44" y="204" width="76" height="2" rx="1" fill="url(#rule)"/>
-    <path d="M44 230H540" fill="none" stroke="url(#fadeLine)"/>
-
-    <!-- text block -->
-    <text class="kicker" x="44" y="54">NEW DELHI, INDIA · SOFTWARE ENGINEER</text>
-    <text class="title" x="44" y="140" fill="#0F172A">Rahul Kumar</text>
-    <g mask="url(#glyphMask)" opacity=".55" aria-hidden="true">
-      <rect class="sheenBand" x="-220" y="82" width="200" height="76" fill="url(#sheenBandGrad)"/>
-    </g>
-    <text class="subtitle" x="44" y="186">Full-stack engineer · developer tooling · AI systems</text>
-    <text class="meta" x="44" y="260">rahull.tech · github.com/Rahulkumar0407</text>
-
-    <!-- right-side signal / prompt-cache diff motif -->
-    <g aria-hidden="true">
-      <g fill="none">
-        <circle cx="866" cy="150" r="99" stroke="#0284C7" stroke-opacity=".08"/>
-        <g class="spin">
-          <circle cx="866" cy="150" r="88" stroke="#0284C7" stroke-opacity=".34" stroke-dasharray="2 7"/>
-          <path d="M866 62 A88 88 0 0 1 928 88" stroke="#38BDF8" stroke-opacity=".8" stroke-width="1.5" stroke-linecap="round"/>
-          <circle cx="866" cy="62" r="7" fill="#38BDF8" fill-opacity=".1" stroke="none"/>
-          <circle cx="866" cy="62" r="3.2" fill="#0284C7" stroke="none"/>
-        </g>
-        <g class="spinRev">
-          <circle cx="930" cy="150" r="2.4" fill="#0284C7" fill-opacity=".85" stroke="none"/>
-        </g>
-        <circle cx="866" cy="150" r="64" stroke="#0284C7" stroke-opacity=".17"/>
-        <circle cx="866" cy="150" r="40" stroke="url(#ringGrad)" stroke-width="1.2"/>
-        <path d="M766 150h8M866 51v7M866 242v7M957 150h8" stroke="#0284C7" stroke-opacity=".32"/>
-      </g>
-      <circle cx="866" cy="150" r="22" fill="#FFFFFF" stroke="#0284C7" stroke-opacity=".42"/>
-      <circle cx="866" cy="150" r="11" fill="#0284C7" fill-opacity=".08"/>
-      <circle class="core" cx="866" cy="150" r="4.5" fill="#0284C7"/>
-
-      <!-- fingerprint chips -->
-      <g>
-        <rect x="610" y="74" width="150" height="32" rx="8" fill="url(#chipFill)" stroke="#E2E8F0"/>
-        <circle class="dotPulse" cx="624" cy="90" r="2.6" fill="#0284C7"/>
-        <text class="chipHash" x="636" y="94" fill="#0F172A">a92f·a92f</text>
-        <text class="chipLabel" x="748" y="94" fill="#0284C7" text-anchor="end">match</text>
-
-        <rect x="610" y="194" width="150" height="32" rx="8" fill="url(#chipFill)" stroke="#E2E8F0"/>
-        <circle cx="624" cy="210" r="2.6" fill="#94A3B8"/>
-        <text class="chipHash" x="636" y="214" fill="#334155">a92f·e31b</text>
-        <text class="chipLabel" x="748" y="214" fill="#94A3B8" text-anchor="end">drift</text>
-      </g>
-
-      <!-- dotted links from chips to the orbital core -->
-      <g fill="none" stroke-linecap="round">
-        <path class="linkA" d="M760 90 C 777 90 786 97 792 106" stroke="#0284C7" stroke-opacity=".45" stroke-dasharray="2 5"/>
-        <path class="linkB" d="M760 210 C 777 210 786 203 792 194" stroke="#94A3B8" stroke-opacity=".8" stroke-dasharray="2 5"/>
-        <circle cx="792" cy="106" r="2.2" fill="#0284C7" fill-opacity=".65" stroke="none"/>
-        <circle cx="792" cy="194" r="2.2" fill="#94A3B8" fill-opacity=".9" stroke="none"/>
-      </g>
-    </g>
-  </g>
-
-  <rect x="0.5" y="0.5" width="999" height="299" rx="16" fill="none" stroke="#E2E8F0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Rahul Kumar — Delhi, India</title>
+  <desc>Rahul Kumar. Delhi, India. B.Tech CSE (AI), MAIT — graduating 2028.</desc>
+  <style>
+    .h-name { animation: h-rise .8s ease-out both; }
+    .h-sub1 { animation: h-rise .8s ease-out .25s both; }
+    .h-sub2 { animation: h-rise .8s ease-out .45s both; }
+    .h-amber { transform-box: view-box; transform-origin: 36px 190px; animation: h-grow .9s ease-out .5s both; }
+    @keyframes h-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes h-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+  </style>
+  <rect x="0" y="0" width="1000" height="220" rx="12" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1"/>
+  <text class="h-name" x="36" y="92" font-size="54" font-weight="600" fill="#111111">Rahul Kumar</text>
+  <text class="h-sub1" x="36" y="128" font-size="20" fill="#595959">Delhi, India</text>
+  <text class="h-sub2" x="36" y="156" font-size="20" fill="#595959">B.Tech CSE (AI), MAIT — graduating 2028</text>
+  <line x1="36" y1="190" x2="964" y2="190" stroke="#E5E5E5" stroke-width="1"/>
+  <rect class="h-amber" x="36" y="188" width="180" height="4" fill="#D97706"/>
 </svg>
