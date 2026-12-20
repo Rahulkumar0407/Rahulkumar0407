@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="nowl-title nowl-desc">
+  <title id="nowl-title">Rahul Kumar — now</title>
+  <desc id="nowl-desc">Animated terminal window titled rahul@delhi — ~/now. The command cat now.txt lists: president, Aivolutions · CSE-AIML society, MAIT; building, StillMark — prompt-cache diagnostics; open to, software engineering roles. A prompt and blinking cursor wait below.</desc>
+  <defs>
+    <radialGradient id="nowl-glow" cx="0.84" cy="0.1" r="0.6">
+      <stop stop-color="#0284C7" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nowl-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#0F172A" stop-opacity="0.035"/>
+      <stop offset="1" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="nowl-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#0284C7" opacity="0.025"/>
+    </pattern>
+    <clipPath id="nowl-clip">
+      <rect width="1000" height="260" rx="14"/>
+    </clipPath>
+    <style>
+      .nowl-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .nowl-chrome { font-size: 11.5px; letter-spacing: 0.4px; }
+      .nowl-body { font-size: 15px; }
+      .nowl-key { font-size: 14px; letter-spacing: 0.3px; fill: #64748B; }
+      .nowl-prompt { fill: #0284C7; font-weight: 600; }
+      .nowl-line { animation: nowl-reveal 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+      .nowl-l1 { animation-delay: 0.12s; }
+      .nowl-l2 { animation-delay: 0.4s; }
+      .nowl-l3 { animation-delay: 0.68s; }
+      .nowl-l4 { animation-delay: 0.96s; }
+      .nowl-l5 { animation-delay: 1.24s; }
+      .nowl-cursor { fill: #0284C7; animation: nowl-blink 1.06s step-end 1.8s infinite; }
+      @keyframes nowl-reveal { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes nowl-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .nowl-line, .nowl-cursor { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#nowl-clip)">
+    <rect width="1000" height="260" fill="#FFFFFF"/>
+    <rect width="1000" height="260" fill="url(#nowl-glow)"/>
+    <rect y="40" width="1000" height="220" fill="url(#nowl-scan)"/>
+    <rect width="1000" height="40" fill="#F4F5F7"/>
+    <rect y="40" width="1000" height="1" fill="#E2E8F0"/>
+    <rect y="41" width="1000" height="9" fill="url(#nowl-shade)"/>
+    <g class="nowl-mono nowl-chrome">
+      <circle cx="22" cy="20" r="4.5" fill="#94A3B8" opacity="0.75"/>
+      <circle cx="38" cy="20" r="4.5" fill="#94A3B8" opacity="0.6"/>
+      <circle cx="54" cy="20" r="4.5" fill="#94A3B8" opacity="0.45"/>
+      <text x="76" y="24.5"><tspan fill="#0F172A">rahul@delhi</tspan><tspan fill="#334155"> — ~/now</tspan></text>
+    </g>
+    <g class="nowl-mono nowl-body">
+      <g class="nowl-line nowl-l1">
+        <text x="32" y="86"><tspan class="nowl-prompt">$</tspan><tspan x="50" fill="#0F172A">cat now.txt</tspan></text>
+      </g>
+      <g class="nowl-line nowl-l2">
+        <text x="32" y="118"><tspan class="nowl-key">president</tspan><tspan x="152" fill="#334155"><tspan fill="#0F172A">Aivolutions</tspan> · CSE-AIML society, MAIT</tspan></text>
+      </g>
+      <g class="nowl-line nowl-l3">
+        <text x="32" y="148"><tspan class="nowl-key">building</tspan><tspan x="152" fill="#334155"><tspan fill="#0F172A">StillMark</tspan> — prompt-cache diagnostics</tspan></text>
+      </g>
+      <g class="nowl-line nowl-l4">
+        <text x="32" y="178"><tspan class="nowl-key">open to</tspan><tspan x="152" fill="#334155">software engineering roles</tspan></text>
+      </g>
+      <g class="nowl-line nowl-l5">
+        <text x="32" y="212" class="nowl-prompt">$</text>
+        <rect class="nowl-cursor" x="50" y="198.5" width="8.5" height="16" rx="1.5"/>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="259" rx="14" fill="none" stroke="#E2E8F0"/>
+</svg>

@@ -1,1 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="172" viewBox="0 0 400 172" role="img"><rect x="0" y="0" width="400" height="172" rx="10" fill="#202935" stroke="none"/><text x="17" y="23" font-family="monospace" font-size="11" font-weight="700" fill="#a4c9a7" text-anchor="start">01 / AI INFRASTRUCTURE</text><path d="M17 31L383 31" stroke="#47535d" stroke-width="1.6" fill="none" /><rect x="18" y="43" width="133" height="27" rx="5" fill="#16202b" stroke="#465665"/><text x="28" y="61" font-family="monospace" font-size="13" font-weight="600" fill="#a4c9a7" text-anchor="start">a92f · a92f</text><path d="M151 56L180 56" stroke="#a4c9a7" stroke-width="1.6" fill="none" stroke-dasharray="3 3"/><rect x="18" y="77" width="133" height="27" rx="5" fill="#16202b" stroke="#465665"/><text x="28" y="95" font-family="monospace" font-size="13" font-weight="600" fill="#f0b487" text-anchor="start">a92f · e31b</text><path d="M151 90L180 90" stroke="#f0b487" stroke-width="1.6" fill="none" stroke-dasharray="3 3"/><rect x="180" y="43" width="99" height="61" rx="5" fill="#354b48" stroke="#82a995"/><text x="229.5" y="69" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#e8e5d8" text-anchor="middle">StillMark</text><text x="229.5" y="86" font-family="monospace" font-size="10" font-weight="500" fill="#a4c9a7" text-anchor="middle">compare</text><path d="M279 56L298 56" stroke="#a4c9a7" stroke-width="1.6" fill="none" /><path d="M279 90L298 90" stroke="#f0b487" stroke-width="1.6" fill="none" /><text x="304" y="60" font-family="monospace" font-size="12" font-weight="700" fill="#a4c9a7" text-anchor="start">MATCH</text><text x="304" y="94" font-family="monospace" font-size="12" font-weight="700" fill="#f0b487" text-anchor="start">DRIFT</text><text x="18" y="139" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#f3ead8" text-anchor="start">Find what changed.</text><text x="18" y="155" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500" fill="#aeb8bf" text-anchor="start">Prompt-cache diagnostics</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="172" viewBox="0 0 400 172" role="img" aria-labelledby="smTitle smDesc">
+  <title id="smTitle">StillMark — prompt-cache diagnostics</title>
+  <desc id="smDesc">Project card for StillMark, an AI infrastructure project. Two cache-fingerprint chips, a92f · a92f (match) and a92f · e31b (drift), connect through a central StillMark compare node to MATCH and DRIFT outcomes. Find what changed. Prompt-cache diagnostics.</desc>
+  <defs>
+    <linearGradient id="sm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="sm-glow">
+      <stop offset="0" stop-color="#34D399" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sm-node" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16223A"/>
+      <stop offset="1" stop-color="#111C2E"/>
+    </linearGradient>
+    <clipPath id="sm-clip">
+      <rect x="0.5" y="0.5" width="399" height="171" rx="12"/>
+    </clipPath>
+    <style>
+      .sm-kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; fill: #34D399; }
+      .sm-chip { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 13px; font-weight: 600; }
+      .sm-node-title { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+      .sm-node-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 10px; font-weight: 500; fill: #34D399; }
+      .sm-label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 12px; font-weight: 700; letter-spacing: .4px; }
+      .sm-headline { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #F8FAFC; }
+      .sm-tagline { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .sm-link-a { animation: sm-march 14s linear infinite; }
+      .sm-link-b { animation: sm-march 18s linear infinite; }
+      .sm-ring { opacity: .35; animation: sm-pulse 5.5s ease-in-out infinite; }
+      @keyframes sm-march { to { stroke-dashoffset: -12; } }
+      @keyframes sm-pulse { 0%, 100% { opacity: .18; } 50% { opacity: .62; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#sm-clip)">
+    <rect width="400" height="172" fill="url(#sm-bg)"/>
+    <ellipse cx="229.5" cy="73" rx="112" ry="54" fill="url(#sm-glow)"/>
+
+    <text class="sm-kicker" x="18" y="23">01 / AI INFRASTRUCTURE</text>
+    <path d="M18 31H382" fill="none" stroke="#334155" stroke-width="1.2"/>
+
+    <rect x="18" y="43" width="133" height="27" rx="5" fill="#16223A" stroke="#334155"/>
+    <text class="sm-chip" x="28" y="61" fill="#34D399">a92f · a92f</text>
+    <path class="sm-link-a" d="M151 56H180" fill="none" stroke="#34D399" stroke-width="1.6" stroke-dasharray="3 3"/>
+
+    <rect x="18" y="77" width="133" height="27" rx="5" fill="#16223A" stroke="#334155"/>
+    <text class="sm-chip" x="28" y="95" fill="#FBBF24">a92f · e31b</text>
+    <path class="sm-link-b" d="M151 90H180" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="3 3"/>
+
+    <rect class="sm-ring" x="175" y="38" width="109" height="71" rx="8" fill="none" stroke="#34D399" stroke-width="1.2"/>
+    <rect x="180" y="43" width="99" height="61" rx="5" fill="url(#sm-node)" stroke="#34D399" stroke-opacity=".55"/>
+    <text class="sm-node-title" x="229.5" y="69" text-anchor="middle">StillMark</text>
+    <text class="sm-node-sub" x="229.5" y="86" text-anchor="middle">compare</text>
+
+    <path d="M279 56H298" fill="none" stroke="#34D399" stroke-opacity=".8" stroke-width="1.6"/>
+    <path d="M279 90H298" fill="none" stroke="#FBBF24" stroke-opacity=".8" stroke-width="1.6"/>
+    <text class="sm-label" x="304" y="60" fill="#34D399">MATCH</text>
+    <text class="sm-label" x="304" y="94" fill="#FBBF24">DRIFT</text>
+
+    <text class="sm-headline" x="18" y="139">Find what changed.</text>
+    <text class="sm-tagline" x="18" y="155">Prompt-cache diagnostics</text>
+  </g>
+  <rect x="0.5" y="0.5" width="399" height="171" rx="12" fill="none" stroke="#1E293B"/>
+</svg>
